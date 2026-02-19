@@ -8,12 +8,12 @@ The project is built using pure HTML without any external libraries or framework
 
 -The main objective of this repository is to:
 
--Strengthen understanding of HTML document structure
+-Strengthen understanding of HTML document structure.
 
--Practice semantic and formatting tags
+-Practice semantic and formatting tags.
 
--Improve clarity and readability in HTML code
+-Improve clarity and readability in HTML code.
 
--Develop hands-on experience with real examples
+-Develop hands-on experience with real examples.
 
--Build a strong foundation for frontend developmen
+-Build a strong foundation for frontend development.
